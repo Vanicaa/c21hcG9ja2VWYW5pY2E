@@ -12,39 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Vanica =====
-[1]Vanica      |10:50:55 | 01-01-2027| login OK @gvanicaa | score=5390 rank=622
-[1]Vanica      |10:50:55 | 01-01-2027| serverTime=2027-01-01T10:50:54.000Z local=2027-01-01T10:50:55.079Z
+[1]Vanica      |10:03:22 | 02-01-2027| login OK @gvanicaa | score=5430 rank=611
+[1]Vanica      |10:03:22 | 02-01-2027| serverTime=2027-01-02T10:03:22.000Z local=2027-01-02T10:03:22.527Z
 --> [1]Vanica menjalankan: Claim Daily
-[1]Vanica      |10:50:56 | 01-01-2027| daily: OK +10 poin score=5400
+[1]Vanica      |10:03:23 | 02-01-2027| daily: OK +10 poin score=5440
 --> [1]Vanica menjalankan: Auto All Tasks (3 pending)
-[1]Vanica      |10:50:57 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/gvanicaa/status/2138950812815347478
-[1]Vanica      |10:50:57 | 01-01-2027| delay 10s...
-[1]Vanica      |10:51:09 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/gvanicaa/status/2138950739010888675
-[1]Vanica      |10:51:09 | 01-01-2027| delay 10s...
-[1]Vanica      |10:51:20 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/gvanicaa/status/2138950669013256301
-[1]Vanica      |10:51:20 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Vanica      |10:51:21 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/gvanicaa/status/2138950661538734912
+[1]Vanica      |10:03:25 | 02-01-2027| [1/3] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/gvanicaa/status/2139301029606340129
+[1]Vanica      |10:03:25 | 02-01-2027| delay 10s...
+[1]Vanica      |10:03:37 | 02-01-2027| [2/3] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/gvanicaa/status/2139300978121876802
+[1]Vanica      |10:03:37 | 02-01-2027| delay 10s...
+[1]Vanica      |10:03:48 | 02-01-2027| [3/3] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/gvanicaa/status/2139301228123979359
+[1]Vanica      |10:03:48 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Vanica      |10:03:50 | 02-01-2027| [1/1] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139278755390701 | proof=https://x.com/gvanicaa/status/2139301087049998763
 --> [1]Vanica menjalankan: Watch Anime
-[1]Vanica      |10:51:21 | 01-01-2027| watch: semua video sudah completed
+[1]Vanica      |10:03:50 | 02-01-2027| watch: semua video sudah completed
 --> [1]Vanica menjalankan: Read Article
-[1]Vanica      |10:51:22 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Vanica      |10:51:23 | 01-01-2027| mint eligibility: {"userId":"1596223715494498304","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vanicaa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Vanica      |10:51:23 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Vanica      |10:03:51 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Vanica      |10:03:51 | 02-01-2027| mint eligibility: {"userId":"1596223715494498304","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vanicaa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Vanica      |10:03:51 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Vanica menjalankan: Quiz Anime
 --> [1]Vanica menjalankan: Music Missions (realtime, bisa lama!)
-[1]Vanica      |10:51:24 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Vanica      |10:51:24 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Vanica      |10:51:24 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Vanica      |10:51:24 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Vanica      |10:03:52 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Vanica      |10:03:53 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Vanica      |10:03:53 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Vanica      |10:03:53 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Vanica menjalankan: Claim Missions
-[1]Vanica      |10:51:24 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Vanica      |10:51:24 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Vanica      |10:51:24 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Vanica      |10:03:53 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Vanica      |10:03:53 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Vanica      |10:03:53 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Vanica menjalankan: Check Eligibility
 
 --- eligibility [1]Vanica ---
-  @gvanicaa | score=5390 rank=622
-  tasks    [###########---------] 4/7
+  @gvanicaa | score=5430 rank=611
+  tasks    [#############-------] 5/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Vanica menjalankan: Read Manga
-[1]Vanica      |10:51:26 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Vanica      |10:03:55 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Vanica menjalankan: Get Gift
-[1]Vanica      |10:51:28 | 01-01-2027| gift: 3/12 belum diterima
-[1]Vanica      |10:51:28 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Vanica      |10:51:31 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Vanica      |10:51:33 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanica      |10:03:57 | 02-01-2027| gift: 3/12 belum diterima
+[1]Vanica      |10:03:57 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanica      |10:04:00 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Vanica      |10:04:02 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Vanica menjalankan: Setup Profile
-[1]Vanica      |10:51:36 | 01-01-2027| profile: bio="Nothing" fav=kagura rewardAt=1791415763
-[1]Vanica      |10:51:36 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Vanica      |10:04:05 | 02-01-2027| profile: bio="Nothing" fav=kagura rewardAt=1791415763
+[1]Vanica      |10:04:05 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Vanica menjalankan: Bind Wallet
-[1]Vanica      |10:51:36 | 01-01-2027| wallet: sudah terikat E8xrmXYtfe... (solana)
+[1]Vanica      |10:04:05 | 02-01-2027| wallet: sudah terikat E8xrmXYtfe... (solana)
 
 == RINGKASAN ==
 - Vanica: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
